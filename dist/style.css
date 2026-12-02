@@ -2690,6 +2690,7 @@ header .header-actions a[aria-current] {
   margin-top: 1rem;
 }
 :is(
+  #about-our-company,
   #our-mission,
   #our-vision,
   #our-goals,
