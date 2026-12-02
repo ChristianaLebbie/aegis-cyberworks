@@ -2524,11 +2524,21 @@ header .header-actions a[aria-current] {
   font-weight: 700;
   text-align: center;
 }
+#company-timeline > .section-photo-background {
+  opacity: 0.38;
+  border-radius: inherit;
+}
+#company-timeline > .section-photo-background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #07192545, transparent, #07192545);
+}
 #company-timeline {
   --timeline-line: #74e4d1;
   margin-top: 0.75rem;
-  padding: clamp(1.25rem, 4vw, 3rem);
-  border-radius: 26px;
+  padding: clamp(1rem, 2.5vw, 1.75rem);
+  border-radius: 20px;
   color: #f3fbff;
   background:
     radial-gradient(ellipse at 85% 0%, #174b68, transparent 55%),
@@ -2558,11 +2568,11 @@ header .header-actions a[aria-current] {
   flex: 1 1 0;
   min-width: 0;
   align-self: flex-start;
-  min-height: 10.5rem;
-  padding: clamp(0.65rem, 1.2vw, 1rem);
+
+  padding: 0.65rem 0.75rem;
   border: 1px solid #a4dcf13d;
   border-radius: 14px;
-  background: #0e2b42;
+  background: #0b253ce8;
   box-shadow: 0 10px 20px #06131f65;
 }
 .company-timeline li:nth-child(odd) {
@@ -2651,7 +2661,7 @@ header .header-actions a[aria-current] {
   .company-timeline li:nth-child(odd) {
     align-self: stretch;
     min-height: 0;
-    padding: 1rem;
+    padding: 0.7rem 0.85rem;
   }
   .company-timeline li::before,
   .company-timeline li:nth-child(odd)::before {
