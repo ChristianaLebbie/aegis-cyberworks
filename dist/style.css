@@ -2573,3 +2573,35 @@ header .header-actions a[aria-current] {
     left: -7px;
   }
 }
+
+.home-profile-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem 0.8rem;
+  padding: 0;
+  margin: 1rem 0;
+  list-style: none;
+}
+.home-profile-links a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.home-contact-links {
+  justify-content: center;
+  margin-top: 1rem;
+}
+:is(
+  #our-mission,
+  #our-vision,
+  #our-goals,
+  #company-timeline,
+  #partnerships,
+  #company-profile,
+  #expertise,
+  #work-together
+) {
+  scroll-margin-top: 5rem;
+}
