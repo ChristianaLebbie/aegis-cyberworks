@@ -2725,3 +2725,8 @@ header .header-actions a[aria-current] {
 .service-offering p {
   margin: 0.65rem 0 0;
 }
+
+#cyber-advocacy .community-card .topic-icon[src$=".svg"] {
+  filter: brightness(0) saturate(100%) invert(52%) sepia(93%) saturate(2169%)
+    hue-rotate(178deg) brightness(104%) contrast(98%);
+}
