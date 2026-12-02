@@ -2525,7 +2525,7 @@ header .header-actions a[aria-current] {
   text-align: center;
 }
 #company-timeline > .section-photo-background {
-  opacity: 0.38;
+  opacity: 0.46;
   border-radius: inherit;
 }
 #company-timeline > .section-photo-background::after {
@@ -2537,7 +2537,7 @@ header .header-actions a[aria-current] {
 #company-timeline {
   --timeline-line: #74e4d1;
   margin-top: 0.75rem;
-  padding: clamp(1rem, 2.5vw, 1.75rem);
+  padding: clamp(0.8rem, 2vw, 1.25rem);
   border-radius: 20px;
   color: #f3fbff;
   background:
@@ -2569,7 +2569,7 @@ header .header-actions a[aria-current] {
   min-width: 0;
   align-self: flex-start;
 
-  padding: 0.65rem 0.75rem;
+  padding: 0.5rem 0.65rem;
   border: 1px solid #a4dcf13d;
   border-radius: 14px;
   background: #0b253ce8;
@@ -2604,7 +2604,7 @@ header .header-actions a[aria-current] {
 }
 .company-timeline h3 {
   color: inherit;
-  margin: 0.55rem 0 0.35rem;
+  margin: 0.35rem 0 0.2rem;
   font-size: 1rem;
   overflow-wrap: anywhere;
 }
@@ -2649,7 +2649,7 @@ header .header-actions a[aria-current] {
   .company-timeline {
     flex-direction: column;
     padding-inline-start: 1.6rem;
-    margin-top: 1.5rem;
+    margin-top: 0.95rem;
   }
   .company-timeline::before {
     inset: 1.45rem auto 1.45rem 0.4rem;
@@ -2661,7 +2661,17 @@ header .header-actions a[aria-current] {
   .company-timeline li:nth-child(odd) {
     align-self: stretch;
     min-height: 0;
-    padding: 0.7rem 0.85rem;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: baseline;
+    gap: 0.15rem 0.65rem;
+    padding: 0.55rem 0.7rem;
+  }
+  .company-timeline h3 {
+    margin: 0;
+  }
+  .company-timeline p {
+    grid-column: 2;
   }
   .company-timeline li::before,
   .company-timeline li:nth-child(odd)::before {
