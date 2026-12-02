@@ -2702,3 +2702,26 @@ header .header-actions a[aria-current] {
 ) {
   scroll-margin-top: 5rem;
 }
+
+.service-offerings {
+  align-items: start;
+  list-style: none;
+  padding: 0;
+}
+.service-offering {
+  margin: 0;
+}
+.service-offering summary {
+  min-height: 44px;
+  align-content: center;
+  color: var(--text);
+}
+.service-offering summary::marker {
+  color: var(--accent);
+}
+.service-offering[open] {
+  border-color: var(--accent);
+}
+.service-offering p {
+  margin: 0.65rem 0 0;
+}
